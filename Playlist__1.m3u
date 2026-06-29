@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:0 CUID="2" tvg-name="TVRI sport" tvg-logo="https://assets.football-logos.cc/logos/tournaments/1500x1500/fifa-world-cup-2026--white.10e0b37b.png" group-title="Sports",TVRI sport
-https://scontent-cdg4-2.xx.fbcdn.net/hvideo-prn/_nc_cat-109/_nc_sr_t-4/v/rASc1-1kW1cSNx7Uno6z2ZQ-lwh9q1TLKvsmgDVK1IFP-Cg/_nc_ohc-Q-B5JoLthG0Q7kNvwH5sKCT/live-dash/dash-md/122170013126820017.mpd?_nc_eui2=AeHrzZsqpLsG1-SZCAyIokBgYLacqUntV7FgtpypSe1XsTL5xgBUJLTdq8ckCCRRRkqYiv6Gh4uKuUYPwK2cPHRl&_nc_zt=28&ccb=2-4&lvp=1&ms=m_CN&p_bd=nHLsBXX9pmhrJe9TohXN&sc_t=1&oh=00_Af8WF-91zRfN861fhbZo2tZKLcx6D3hXG-L5EXfQTlyVew&oe=6A444400
+https://scontent-cdg4-1.xx.fbcdn.net/hvideo-prn/_nc_cat-102/_nc_sr_t-4/v/rASe4nppI_o6vOCRJSXyR52Blqe08sw2y2ubLQWA-UZQw8Q/_nc_ohc-h7865LQErXEQ7kNvwG71X5u/live-dash/dash-md/122170055474820017.mpd?_nc_eui2=AeGOFSRH2Xq97XUFqIEWLXhwjeN0cQaAnMON43RxBoCcwzZGiufsxZSW383f09j0K4sT43yb--5egdt6AuYhGjRV&_nc_zt=28&ccb=2-4&lvp=1&ms=m_CN&p_bd=f4WFmOnvD7SqRzO0KpNA&sc_t=1&oh=00_Af990LOTzD6E6Ct5V_BCToWpvJ1u2l89urJw3qbwGwYgIg&oe=6A449938
 #EXTINF:0 CUID="1" tvg-name="DekhoPrime CrazeTV" tvg-logo="https://raw.githubusercontent.com/imShakil/tvlink/refs/heads/main/dekho-prime-icon-192.webp" group-title="Sports",DekhoPrime CrazeTV
 https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Caze/Caze_TV_BR/Caze_TV.m3u8
 #EXTINF:0 CUID="4" tvg-name="TNS 1" tvg-logo="https://assets.football-logos.cc/logos/tournaments/1500x1500/fifa-world-cup-2026--white.10e0b37b.png" group-title="Sports",TNS 1
@@ -33,8 +33,8 @@ https://trs1.aynaott.com/tsports/index.m3u8
 https://1nyaler.streamhostingcdn.top/stream/94/index.m3u8
 #EXTINF:0 CUID="20" tvg-name="Telemundo" tvg-logo="https://assets.football-logos.cc/logos/tournaments/1500x1500/fifa-world-cup-2026--white.10e0b37b.png" group-title="Sports",Telemundo
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
-#EXTINF:0 CUID="21" tvg-name="ESPN S1" tvg-logo="https://assets.football-logos.cc/logos/tournaments/1500x1500/fifa-world-cup-2026--white.10e0b37b.png" group-title="Sports",ESPN S1
-https://1nyaler.streamhostingcdn.top/stream/97/index.m3u8
+#EXTINF:0 CUID="21" tvg-name="beIN SP⚽RTS 1 4K" tvg-logo="https://assets.football-logos.cc/logos/tournaments/1500x1500/fifa-world-cup-2026--white.10e0b37b.png" group-title="Sports",ESPN S1
+http://asmrasmr.live:8080/live/1793416520/3146985400/1295224.m3u8
 #EXTINF:0 CUID="22" tvg-name="ESPN S2" tvg-logo="https://assets.football-logos.cc/logos/tournaments/1500x1500/fifa-world-cup-2026--white.10e0b37b.png" group-title="Sports",ESPN S2
 http://186.33.40.97:8789/play/20
 #EXTINF:0 CUID="23" tvg-name="D Sports" tvg-logo="https://assets.football-logos.cc/logos/tournaments/1500x1500/fifa-world-cup-2026--white.10e0b37b.png" group-title="Sports",D Sports
