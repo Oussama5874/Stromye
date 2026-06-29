@@ -33,7 +33,7 @@ https://trs1.aynaott.com/tsports/index.m3u8
 https://1nyaler.streamhostingcdn.top/stream/94/index.m3u8
 #EXTINF:0 CUID="20" tvg-name="Telemundo" tvg-logo="https://assets.football-logos.cc/logos/tournaments/1500x1500/fifa-world-cup-2026--white.10e0b37b.png" group-title="Sports",Telemundo
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
-#EXTINF:0 CUID="21" tvg-name="beIN SP⚽RTS 1 4K" tvg-logo="https://assets.football-logos.cc/logos/tournaments/1500x1500/fifa-world-cup-2026--white.10e0b37b.png" group-title="Sports",ESPN S1
+#EXTINF:0 CUID="21" tvg-name="beIN SP⚽RTS 1 4K" tvg-logo="https://assets.football-logos.cc/logos/tournaments/1500x1500/fifa-world-cup-2026--white.10e0b37b.png" group-title="Sports",beIN SP⚽RTS1 4k
 http://asmrasmr.live:8080/live/1793416520/3146985400/1295224.m3u8
 #EXTINF:0 CUID="22" tvg-name="ESPN S2" tvg-logo="https://assets.football-logos.cc/logos/tournaments/1500x1500/fifa-world-cup-2026--white.10e0b37b.png" group-title="Sports",ESPN S2
 http://186.33.40.97:8789/play/20
